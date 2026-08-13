@@ -1,0 +1,54 @@
+{
+  "channel": {
+    "name": "Sample Channel",
+    "handle": "@sample",
+    "subscribers": 21900,
+    "total_videos": 216
+  },
+  "date": "August 13, 2026",
+  "description": "Sample verification report generated to prove the local YouTube Research skill report generator works.",
+  "queries_run": 1,
+  "outliers_found": 1,
+  "credits_used": 0,
+  "tiers": [
+    {
+      "name": "TIER 1: TEST OUTLIER",
+      "color": [
+        41,
+        98,
+        255
+      ],
+      "description": "Verification data only, not TubeLab results.",
+      "outliers": [
+        {
+          "rank": 1,
+          "title": "I Built an AI Agent That Finds Video Ideas",
+          "channel": "@samplecreator",
+          "subs": "21.9K",
+          "views": "220,365",
+          "ratio": "10.1",
+          "zscore": "4.2",
+          "video_id": "abc123",
+          "duration": "12 min",
+          "your_angle": "Use this as a smoke test for PDF generation."
+        }
+      ]
+    }
+  ],
+  "video_ideas": [
+    {
+      "rank": 1,
+      "idea": "How I Use AI Agents to Find YouTube Ideas",
+      "why": "Matches the skill schema and exercises the PDF renderer.",
+      "reference": "Sample outlier"
+    }
+  ],
+  "patterns": [
+    {
+      "number": 1,
+      "title": "Outlier framing",
+      "description": "The generator renders tiers, ideas, and patterns correctly."
+    }
+  ],
+  "closing_note": "This is a generated test artifact, not a research report."
+}
